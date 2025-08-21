@@ -1,0 +1,42 @@
+.nav{
+display: flex;
+justify-content: right;
+font-size: 20px;
+gap: 20px;
+list-style: none;
+}
+
+.me{
+display: flex;
+font-size: 20px
+}
+
+.para0{
+display: flex;
+font-size: 20px;
+padding: 5px;
+gap: 5px;
+}
+.para1{
+display: flex;
+font-size: 20px;
+}
+.pro{
+font-size: 20px;
+}
+.con{
+font-size: 20px;
+}
+.get{
+display: flex;
+font-size: 20px;
+list-style: none;
+background-color: aqua;
+width: 8%;
+}
+
+.image{
+display: flex;
+width: 50%;
+height: 200px;  
+}
